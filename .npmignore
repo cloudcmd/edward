@@ -12,8 +12,9 @@ modules/execon
 modules/ace-builds
 client
 coverage
+e2e
+test
+test-results
 
 !.jshintrc
 !modules/ace-builds/src-min
-e2e
-test-results

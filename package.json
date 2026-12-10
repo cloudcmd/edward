@@ -27,6 +27,7 @@
     "start": "madrun start",
     "start:dev": "madrun start:dev",
     "lint": "madrun lint",
+    "test": "madrun test",
     "test:e2e": "madrun test:e2e",
     "lint:bin": "madrun lint:bin",
     "lint:client": "madrun lint:client",
@@ -90,6 +91,7 @@
     "rimraf": "^6.1.2",
     "smalltalk": "^5.0.0",
     "style-loader": "^4.0.0",
+    "supertape": "^13.6.2",
     "wraptile": "^3.0.0",
     "zipio": "^1.0.2"
   },
