@@ -385,7 +385,6 @@ Edward.prototype.setMode = function(mode) {
 Edward.prototype.setModeForPath = function(path) {
     const session = this._getSession();
     const {modesByName} = this._Modelist;
-    
     const name = path
         .split('/')
         .pop();

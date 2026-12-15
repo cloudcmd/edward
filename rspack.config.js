@@ -1,10 +1,8 @@
-import path, {dirname} from 'node:path';
+import path from 'node:path';
 import {env} from 'node:process';
-import {fileURLToPath} from 'node:url';
 import {rspack} from '@rspack/core';
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
+const __dirname = import.meta.dirname;
 const dir = './client';
 const isDev = env.NODE_ENV === 'development';
 
